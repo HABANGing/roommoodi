@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour start="node2" apprev="20035" appversion="7.0.12">
+  <panorama id="node2" hideabout="1">
+    <input levelingpitch="0" height="2992" levelbias="0.400" levelingroll="0" width="2992" levelbiashidpi="1.000" leveltilesize="510" overlap="1" leveltileurl="tiles/node2/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level predecode="0" height="2992" preload="0" width="2992"/>
+      <level predecode="0" height="1496" preload="0" width="1496"/>
+      <level predecode="0" height="748" preload="0" width="748"/>
+      <level predecode="1" height="374" preload="1" width="374"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start fov="148.54" projection="4" pan="-86.7757" tilt="1.57519"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovfisheye="360" fov="140" scaletofit="1" pan="360" fovstereographic="330" tilt="90"/>
+    </view>
+    <userdata source="" heading="0" longitude="129.312714" datetime="2025:12:10 09:04:57" nodeid="node2" altitude="7.05" customnodeid="" info="" tags="쇼룸" description="" latitude="35.547025" title="1번방(입구)" author="" copyright="" comment="넓게"/>
+    <hotspots smoothmovement="0" height="20" wordwrap="1" width="180">
+      <label border="1" height="20" enabled="1" textalpha="1" textcolor="0x000000" wordwrap="1" borderalpha="1" width="180" backgroundcolor="0xffffff" bordercolor="0x000000" background="1" backgroundalpha="1" borderradius="1"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" mode="0" bordercolor="0x0000ff" borderalpha="1" backgroundalpha="0.25098"/>
+      <hotspot url="{node3}" target="" tilt="-26.13" skinid="ht_node" distance="12.8644" description="" pan="-147.39" id="Point01" title="1번방-1"/>
+      <hotspot url="{node1}" target="" tilt="-4.73" skinid="ht_node" distance="3248.74" description="" pan="-111.96" id="Point02" title="2번방-1"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" enabled="1" type="crossdissolve" zoomspeed="2" zoomafterinfov="140" zoomafteroutfov="40" zoomoutpause="1" zoomfov="40" blendtime="1" softedge="0" delay="none" zoomout="0" blendcolor="0x000000"/>
+    <autorotate startloaded="0" horizonfromdefview="0" nodedelay="0.00" enabled="1" noderandom="1" returntohorizon="0.000" delay="10.00" useanimation="0" speed="0.020" nodefilter=""/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control hideabout="1" simulatemass="1" speedwheel="1" lockedmouse="0" lockedkeyboard="0" dblclickfullscreen="0" contextprojections="0" lockedwheel="0" zoomcentercursor="1" lockedkeyboardzoom="0" sensitivity="8" rubberband="0" invertwheel="0" invertcontrol="1" contextfullscreen="1" contextvr="1"/>
+  </panorama>
+  <panorama id="node3" hideabout="1">
+    <input levelingpitch="0" height="2992" levelbias="0.400" levelingroll="0" width="2992" levelbiashidpi="1.000" leveltilesize="510" overlap="1" leveltileurl="tiles/node3/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level predecode="0" height="2992" preload="0" width="2992"/>
+      <level predecode="0" height="1496" preload="0" width="1496"/>
+      <level predecode="0" height="748" preload="0" width="748"/>
+      <level predecode="1" height="374" preload="1" width="374"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start fov="148.54" projection="4" pan="178.957" tilt="-3.86642"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovfisheye="360" fov="140" scaletofit="1" pan="360" fovstereographic="330" tilt="90"/>
+    </view>
+    <userdata source="" heading="0" longitude="129.312856" datetime="2025:12:10 09:04:54" nodeid="node3" altitude="31.10" customnodeid="" info="" tags="쇼룸" description="" latitude="35.547031" title="1번방-1" author="" copyright="" comment=""/>
+    <hotspots smoothmovement="0" height="20" wordwrap="1" width="180">
+      <label border="1" height="20" enabled="1" textalpha="1" textcolor="0x000000" wordwrap="1" borderalpha="1" width="180" backgroundcolor="0xffffff" bordercolor="0x000000" background="1" backgroundalpha="1" borderradius="1"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" mode="0" bordercolor="0x0000ff" borderalpha="1" backgroundalpha="0.25098"/>
+      <hotspot url="{node2}" target="" tilt="-28.1" skinid="ht_node" distance="12.8644" description="" pan="-9.42" id="Point01" title="1번방(입구)"/>
+      <hotspot url="{node4}" target="" tilt="-10.68" skinid="ht_node" distance="1.33434" description="" pan="-201.6" id="Point02" title="1번방-2"/>
+      <hotspot url="{node7}" target="" tilt="-12.2" skinid="ht_node" distance="3.07606" description="" pan="-169.22" id="Point03" title="1번방-3"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" enabled="1" type="crossdissolve" zoomspeed="2" zoomafterinfov="140" zoomafteroutfov="40" zoomoutpause="1" zoomfov="40" blendtime="1" softedge="0" delay="none" zoomout="0" blendcolor="0x000000"/>
+    <autorotate startloaded="0" horizonfromdefview="0" nodedelay="0.00" enabled="1" noderandom="1" returntohorizon="0.000" delay="10.00" useanimation="0" speed="0.020" nodefilter=""/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control hideabout="1" simulatemass="1" speedwheel="1" lockedmouse="0" lockedkeyboard="0" dblclickfullscreen="0" contextprojections="0" lockedwheel="0" zoomcentercursor="1" lockedkeyboardzoom="0" sensitivity="8" rubberband="0" invertwheel="0" invertcontrol="1" contextfullscreen="1" contextvr="1"/>
+  </panorama>
+  <panorama id="node4" hideabout="1">
+    <input levelingpitch="0" height="2992" levelbias="0.400" levelingroll="0" width="2992" levelbiashidpi="1.000" leveltilesize="510" overlap="1" leveltileurl="tiles/node4/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level predecode="0" height="2992" preload="0" width="2992"/>
+      <level predecode="0" height="1496" preload="0" width="1496"/>
+      <level predecode="0" height="748" preload="0" width="748"/>
+      <level predecode="1" height="374" preload="1" width="374"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start fov="148.54" projection="4" pan="119.108" tilt="-5.87738"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovfisheye="360" fov="140" scaletofit="1" pan="360" fovstereographic="330" tilt="90"/>
+    </view>
+    <userdata source="" heading="0" longitude="129.312856" datetime="2025:12:10 09:04:52" nodeid="node4" altitude="30.15" customnodeid="" info="" tags="쇼룸" description="" latitude="35.547019" title="1번방-2" author="" copyright="" comment=""/>
+    <hotspots smoothmovement="0" height="20" wordwrap="1" width="180">
+      <label border="1" height="20" enabled="1" textalpha="1" textcolor="0x000000" wordwrap="1" borderalpha="1" width="180" backgroundcolor="0xffffff" bordercolor="0x000000" background="1" backgroundalpha="1" borderradius="1"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" mode="0" bordercolor="0x0000ff" borderalpha="1" backgroundalpha="0.25098"/>
+      <hotspot url="{node3}" target="" tilt="-14.79" skinid="ht_node" distance="1.33434" description="" pan="-205.81" id="Point01" title="1번방-1"/>
+      <hotspot url="{node7}" target="" tilt="-23.95" skinid="ht_node" distance="3.353" description="" pan="-280.29" id="Point02" title="1번방-3"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" enabled="1" type="crossdissolve" zoomspeed="2" zoomafterinfov="140" zoomafteroutfov="40" zoomoutpause="1" zoomfov="40" blendtime="1" softedge="0" delay="none" zoomout="0" blendcolor="0x000000"/>
+    <autorotate startloaded="0" horizonfromdefview="0" nodedelay="0.00" enabled="1" noderandom="1" returntohorizon="0.000" delay="10.00" useanimation="0" speed="0.020" nodefilter=""/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control hideabout="1" simulatemass="1" speedwheel="1" lockedmouse="0" lockedkeyboard="0" dblclickfullscreen="0" contextprojections="0" lockedwheel="0" zoomcentercursor="1" lockedkeyboardzoom="0" sensitivity="8" rubberband="0" invertwheel="0" invertcontrol="1" contextfullscreen="1" contextvr="1"/>
+  </panorama>
+  <panorama id="node7" hideabout="1">
+    <input levelingpitch="0" height="2992" levelbias="0.400" levelingroll="0" width="2992" levelbiashidpi="1.000" leveltilesize="510" overlap="1" leveltileurl="tiles/node7/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level predecode="0" height="2992" preload="0" width="2992"/>
+      <level predecode="0" height="1496" preload="0" width="1496"/>
+      <level predecode="0" height="748" preload="0" width="748"/>
+      <level predecode="1" height="374" preload="1" width="374"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start fov="148.54" projection="4" pan="-87.2326" tilt="0.0324344"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovfisheye="360" fov="140" scaletofit="1" pan="360" fovstereographic="330" tilt="90"/>
+    </view>
+    <userdata source="" heading="0" longitude="129.312822" datetime="2025:12:10 09:04:49" nodeid="node7" altitude="30.36" customnodeid="" info="" tags="쇼룸" description="" latitude="35.547031" title="1번방-3" author="" copyright="" comment=""/>
+    <hotspots smoothmovement="0" height="20" wordwrap="1" width="180">
+      <label border="1" height="20" enabled="1" textalpha="1" textcolor="0x000000" wordwrap="1" borderalpha="1" width="180" backgroundcolor="0xffffff" bordercolor="0x000000" background="1" backgroundalpha="1" borderradius="1"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" mode="0" bordercolor="0x0000ff" borderalpha="1" backgroundalpha="0.25098"/>
+      <hotspot url="{node3}" target="" tilt="-21.5" skinid="ht_node" distance="3.07606" description="" pan="-210.94" id="Point01" title="1번방-1"/>
+      <hotspot url="{node5}" target="" tilt="-16.53" skinid="ht_node" distance="1.14681" description="" pan="-92.44" id="Point02" title="1번방-4"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" enabled="1" type="crossdissolve" zoomspeed="2" zoomafterinfov="140" zoomafteroutfov="40" zoomoutpause="1" zoomfov="40" blendtime="1" softedge="0" delay="none" zoomout="0" blendcolor="0x000000"/>
+    <autorotate startloaded="0" horizonfromdefview="0" nodedelay="0.00" enabled="1" noderandom="1" returntohorizon="0.000" delay="10.00" useanimation="0" speed="0.020" nodefilter=""/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control hideabout="1" simulatemass="1" speedwheel="1" lockedmouse="0" lockedkeyboard="0" dblclickfullscreen="0" contextprojections="0" lockedwheel="0" zoomcentercursor="1" lockedkeyboardzoom="0" sensitivity="8" rubberband="0" invertwheel="0" invertcontrol="1" contextfullscreen="1" contextvr="1"/>
+  </panorama>
+  <panorama id="node5" hideabout="1">
+    <input levelingpitch="0" height="2992" levelbias="0.400" levelingroll="0" width="2992" levelbiashidpi="1.000" leveltilesize="510" overlap="1" leveltileurl="tiles/node5/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level predecode="0" height="2992" preload="0" width="2992"/>
+      <level predecode="0" height="1496" preload="0" width="1496"/>
+      <level predecode="0" height="748" preload="0" width="748"/>
+      <level predecode="1" height="374" preload="1" width="374"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start fov="148.54" projection="4" pan="-4.08758" tilt="-13.446"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovfisheye="360" fov="140" scaletofit="1" pan="360" fovstereographic="330" tilt="90"/>
+    </view>
+    <userdata source="" heading="0" longitude="129.312814" datetime="2025:12:10 09:04:47" nodeid="node5" altitude="31.06" customnodeid="" info="" tags="쇼룸" description="" latitude="35.547039" title="1번방-4" author="" copyright="" comment=""/>
+    <hotspots smoothmovement="0" height="20" wordwrap="1" width="180">
+      <label border="1" height="20" enabled="1" textalpha="1" textcolor="0x000000" wordwrap="1" borderalpha="1" width="180" backgroundcolor="0xffffff" bordercolor="0x000000" background="1" backgroundalpha="1" borderradius="1"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" mode="0" bordercolor="0x0000ff" borderalpha="1" backgroundalpha="0.25098"/>
+      <hotspot url="{node7}" target="" tilt="-23.87" skinid="ht_node" distance="1.14681" description="" pan="-190.66" id="Point01" title="1번방-3"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" enabled="1" type="crossdissolve" zoomspeed="2" zoomafterinfov="140" zoomafteroutfov="40" zoomoutpause="1" zoomfov="40" blendtime="1" softedge="0" delay="none" zoomout="0" blendcolor="0x000000"/>
+    <autorotate startloaded="0" horizonfromdefview="0" nodedelay="0.00" enabled="1" noderandom="1" returntohorizon="0.000" delay="10.00" useanimation="0" speed="0.020" nodefilter=""/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control hideabout="1" simulatemass="1" speedwheel="1" lockedmouse="0" lockedkeyboard="0" dblclickfullscreen="0" contextprojections="0" lockedwheel="0" zoomcentercursor="1" lockedkeyboardzoom="0" sensitivity="8" rubberband="0" invertwheel="0" invertcontrol="1" contextfullscreen="1" contextvr="1"/>
+  </panorama>
+  <panorama id="node1" hideabout="1">
+    <input levelingpitch="0" height="2992" levelbias="0.400" levelingroll="0" width="2992" levelbiashidpi="1.000" leveltilesize="510" overlap="1" leveltileurl="tiles/node1/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level predecode="0" height="2992" preload="0" width="2992"/>
+      <level predecode="0" height="1496" preload="0" width="1496"/>
+      <level predecode="0" height="748" preload="0" width="748"/>
+      <level predecode="1" height="374" preload="1" width="374"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start fov="148.54" projection="4" pan="90.9418" tilt="-1.33749"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovfisheye="360" fov="140" scaletofit="1" pan="360" fovstereographic="330" tilt="90"/>
+    </view>
+    <userdata source="" heading="0" longitude="129.348394" datetime="2025:12:10 09:04:40" nodeid="node1" altitude="34.98" customnodeid="" info="" tags="쇼룸" description="" latitude="35.543739" title="2번방-1" author="" copyright="" comment=""/>
+    <hotspots smoothmovement="0" height="20" wordwrap="1" width="180">
+      <label border="1" height="20" enabled="1" textalpha="1" textcolor="0x000000" wordwrap="1" borderalpha="1" width="180" backgroundcolor="0xffffff" bordercolor="0x000000" background="1" backgroundalpha="1" borderradius="1"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" mode="0" bordercolor="0x0000ff" borderalpha="1" backgroundalpha="0.25098"/>
+      <hotspot url="{node2}" target="" tilt="-2.55" skinid="ht_node" distance="3248.74" description="" pan="-114.21" id="Point01" title="1번방(입구)"/>
+      <hotspot url="{node8}" target="" tilt="-14.51" skinid="ht_node" distance="0.930048" description="" pan="-133.38" id="Point02" title="2번방-2"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" enabled="1" type="crossdissolve" zoomspeed="2" zoomafterinfov="140" zoomafteroutfov="40" zoomoutpause="1" zoomfov="40" blendtime="1" softedge="0" delay="none" zoomout="0" blendcolor="0x000000"/>
+    <autorotate startloaded="0" horizonfromdefview="0" nodedelay="0.00" enabled="1" noderandom="1" returntohorizon="0.000" delay="10.00" useanimation="0" speed="0.020" nodefilter=""/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control hideabout="1" simulatemass="1" speedwheel="1" lockedmouse="0" lockedkeyboard="0" dblclickfullscreen="0" contextprojections="0" lockedwheel="0" zoomcentercursor="1" lockedkeyboardzoom="0" sensitivity="8" rubberband="0" invertwheel="0" invertcontrol="1" contextfullscreen="1" contextvr="1"/>
+  </panorama>
+  <panorama id="node8" hideabout="1">
+    <input levelingpitch="0" height="2992" levelbias="0.400" levelingroll="0" width="2992" levelbiashidpi="1.000" leveltilesize="510" overlap="1" leveltileurl="tiles/node8/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level predecode="0" height="2992" preload="0" width="2992"/>
+      <level predecode="0" height="1496" preload="0" width="1496"/>
+      <level predecode="0" height="748" preload="0" width="748"/>
+      <level predecode="1" height="374" preload="1" width="374"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start fov="148.54" projection="4" pan="-142.836" tilt="-9.87056"/>
+      <flyin fov="170" projection="9" pan="0" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovfisheye="360" fov="140" scaletofit="1" pan="360" fovstereographic="330" tilt="90"/>
+    </view>
+    <userdata source="" heading="0" longitude="129.348397" datetime="2025:12:10 09:04:45" nodeid="node8" altitude="34.64" customnodeid="" info="" tags="쇼룸" description="" latitude="35.543747" title="2번방-2" author="" copyright="" comment=""/>
+    <hotspots smoothmovement="0" height="20" wordwrap="1" width="180">
+      <label border="1" height="20" enabled="1" textalpha="1" textcolor="0x000000" wordwrap="1" borderalpha="1" width="180" backgroundcolor="0xffffff" bordercolor="0x000000" background="1" backgroundalpha="1" borderradius="1"/>
+      <polystyle backgroundcolor="0x0000ff" handcursor="1" mode="0" bordercolor="0x0000ff" borderalpha="1" backgroundalpha="0.25098"/>
+      <hotspot url="{node1}" target="" tilt="-15.13" skinid="ht_node" distance="0.930048" description="" pan="-190.39" id="Point01" title="2번방-1"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" enabled="1" type="crossdissolve" zoomspeed="2" zoomafterinfov="140" zoomafteroutfov="40" zoomoutpause="1" zoomfov="40" blendtime="1" softedge="0" delay="none" zoomout="0" blendcolor="0x000000"/>
+    <autorotate startloaded="0" horizonfromdefview="0" nodedelay="0.00" enabled="1" noderandom="1" returntohorizon="0.000" delay="10.00" useanimation="0" speed="0.020" nodefilter=""/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control hideabout="1" simulatemass="1" speedwheel="1" lockedmouse="0" lockedkeyboard="0" dblclickfullscreen="0" contextprojections="0" lockedwheel="0" zoomcentercursor="1" lockedkeyboardzoom="0" sensitivity="8" rubberband="0" invertwheel="0" invertcontrol="1" contextfullscreen="1" contextvr="1"/>
+  </panorama>
+  <masternode>
+    <userdata tags="" description="" title="쇼룸 스튜디오" author="21이하" copyright="" comment=""/>
+    <animationsequences>
+      <sequence title="Animation01"/>
+    </animationsequences>
+  </masternode>
+</tour>
